@@ -2,7 +2,7 @@
 androidGradlePlugin = "9.5.3"
 leakcanary = "2.14"
 ksp = "2.3.14"
-hilt = "2.60.1"
+hilt = "2.61"
 activityCompose = "1.13.0"
 composeBom = "2026.11.01"
 kotlin = "2.4.21"
